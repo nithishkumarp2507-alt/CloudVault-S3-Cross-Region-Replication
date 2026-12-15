@@ -1,0 +1,301 @@
+```css
+/* GLOBAL */
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #f1f4fa;
+  color: #172554;
+}
+
+button {
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+/* HEADER */
+.header {
+  background: linear-gradient(120deg, #001b50, #004ba0);
+  color: white;
+  padding: 20px 7%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  box-shadow: 0 4px 12px #0002;
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+
+.brand h2 {
+  margin: 0;
+  font-size: 26px;
+  color: #ffffff;
+  letter-spacing: 1px;
+}
+
+.brand p {
+  margin: 5px 0 0;
+  color: #facc15;
+  font-size: 13px;
+}
+
+.region {
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+  font-size: 13px;
+}
+
+.region span {
+  background: #ffffff1c;
+  border: 1px solid #ffffff40;
+  padding: 10px 14px;
+  border-radius: 20px;
+}
+
+/* MAIN CONTAINER */
+.container {
+  width: 86%;
+  max-width: 1200px;
+  margin: 40px auto;
+}
+
+/* WELCOME */
+.welcome {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px;
+  margin-bottom: 28px;
+}
+
+.welcome h1 {
+  color: #003b7a;
+  margin-bottom: 8px;
+  font-size: 32px;
+}
+
+.welcome p {
+  color: #64748b;
+}
+
+.refresh,
+.view-button {
+  border: 1px solid #d4a017;
+  background: white;
+  color: #003b7a;
+  border-radius: 8px;
+  padding: 11px 16px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-weight: bold;
+}
+
+.refresh:hover,
+.view-button:hover {
+  background: #003b7a;
+  color: white;
+}
+
+/* UPLOAD CARD */
+.upload-card {
+  background: white;
+  border: 2px dashed #d4a017;
+  border-radius: 16px;
+  padding: 40px;
+  text-align: center;
+  box-shadow: 0 5px 20px #001b5010;
+}
+
+.upload-card > svg {
+  color: #004ba0;
+}
+
+.upload-card h2 {
+  color: #003b7a;
+}
+
+.upload-card p {
+  color: #64748b;
+}
+
+.upload-card input {
+  display: block;
+  margin: 20px auto;
+  max-width: 100%;
+}
+
+.upload-button {
+  background: #004ba0;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  padding: 13px 24px;
+  display: inline-flex;
+  gap: 8px;
+  align-items: center;
+  font-weight: bold;
+}
+
+.upload-button:hover {
+  background: #d4a017;
+  color: #001b50;
+}
+
+.selected {
+  color: #004ba0 !important;
+}
+
+/* MESSAGE */
+.message {
+  margin: 20px 0;
+  padding: 15px;
+  border-radius: 8px;
+  background: #e0ecff;
+  color: #003b7a;
+  border-left: 4px solid #d4a017;
+}
+
+/* FILE SECTION */
+.files-section {
+  margin-top: 40px;
+}
+
+.section-heading {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 20px;
+}
+
+.section-heading h2 {
+  color: #003b7a;
+}
+
+.section-heading p {
+  color: #64748b;
+}
+
+/* TABLE */
+.table-wrapper {
+  overflow-x: auto;
+  background: white;
+  border-radius: 12px;
+  box-shadow: 0 4px 15px #001b5010;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  min-width: 650px;
+}
+
+th, td {
+  text-align: left;
+  padding: 17px;
+  border-bottom: 1px solid #e2e8f0;
+}
+
+th {
+  background: #003b7a;
+  color: white;
+}
+
+td {
+  color: #334155;
+}
+
+.file-name {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  overflow-wrap: anywhere;
+}
+
+.file-name svg {
+  flex-shrink: 0;
+  color: #004ba0;
+}
+
+/* STATUS */
+.status {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  font-size: 13px;
+  font-weight: bold;
+}
+
+.completed {
+  color: #15803d;
+}
+
+.pending {
+  color: #b45309;
+}
+
+.failed {
+  color: #dc2626;
+}
+
+.unknown {
+  color: #64748b;
+}
+
+/* VIEW BUTTON */
+.view-button {
+  color: #004ba0;
+}
+
+/* EMPTY */
+.empty {
+  background: white;
+  text-align: center;
+  padding: 45px;
+  border-radius: 12px;
+  color: #64748b;
+}
+
+/* FOOTER */
+footer {
+  text-align: center;
+  padding: 35px 0;
+  background: #001b50;
+  color: #ffffff;
+  font-size: 13px;
+  margin-top: 50px;
+}
+
+/* RESPONSIVE */
+@media (max-width: 700px) {
+  .header {
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 15px;
+  }
+
+  .container {
+    width: 94%;
+  }
+
+  .welcome {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .upload-card {
+    padding: 25px 12px;
+  }
+
+  .welcome h1 {
+    font-size: 25px;
+  }
+}
+```
